@@ -15,18 +15,3 @@ Welcome to the S3QACoreFramework wiki!
 [[Resources]]
         
 [[About us]]
-
-
-
-
-
-
-
-
-
-
-<XML of a thread> for comment/question
-
-Generalize of model/approach to other types of data?
-
-Reader for different dataset is general?
