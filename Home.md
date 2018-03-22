@@ -11,12 +11,8 @@ Welcome to the S3QACoreFramework wiki!
         
 
 [[Resources]]
-        Javadoc
-        Release history
-    Community
-        Whom KeLP is useful to
-        Who is using KeLP?
-        Ask a question
+        
+  
     About us
 
 
