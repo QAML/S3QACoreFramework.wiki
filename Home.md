@@ -29,26 +29,9 @@ To install the core pipeline, the following steps are needed:
 
 
 
-Link to the SemEval data to download and ready to be used in our Jar→ ask salvatore if it is ready.
 
-one minimal jar executable without needs to download anything else ready to be executed (only English is fine)
 
 <XML of a thread> for comment/question
-
-Simple <Question, Comment> classifier
-
-need to use just simple features
-
-Simple <Question, Question> classifier
-
-need to use just simple features
-
-Mini tutorial (for using the pipeline so adapting it to other contexts). An example of piece of code that can be recompile.
-for processing the training and test data 
-
-to train the models
-
-to classify the test set
 
 Generalize of model/approach to other types of data?
 
