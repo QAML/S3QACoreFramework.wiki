@@ -8,7 +8,7 @@ Welcome to the S3QACoreFramework wiki!
 [[Documentation]]
 
 [[Tutorials]]
-        Where can I find more examples ?
+        
 
 [[Resources]]
         Javadoc
