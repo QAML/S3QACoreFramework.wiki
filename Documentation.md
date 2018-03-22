@@ -8,6 +8,44 @@ We contemplate three potential tasks, described [[here|ss]]. XSD templates are p
 
 ## Task A: comment ranking given a forum question
 
+Each instance consists of one question and a number of attached thread comments. The elements and attributes are as follows:
+
+* related_question
+  
+  * subject - subject of the question (mandatory)
+  * body -  body of the question (mandatory)
+  * required attributes
+
+    * id - unique identifier
+    * lang - language of the text (e.g., en, ar)
+    * numberOfCandidates - ??
+
+  * optional attributes
+
+    * category - if the forum has different categories
+    * dateTime - posting time 
+    * userID - unique id of the poster
+    * userName - name of the poster
+
+  * comment the text of a comment in the current thread
+
+    * required attributes
+
+      * id - unique identifier
+      * lang - language of the text (e.g., en, ar)
+      * index - position of the comment in the thread
+      * totalNumberExamples - ??
+
+    * optional attributes
+
+      * relevance - whether the comment is relevant to the question or not (e.g., Good, Bad)
+      * date - posting time 
+      * userID - unique id of the poster 
+      * userName - name of the poster
+
+  The question can have one or more comments within its thread. The fields are as follows:
+
+
 ## Task B: forum questions ranking given a fresh question
 
 ## Task A: comment ranking given a fresh question (and a forum question)
