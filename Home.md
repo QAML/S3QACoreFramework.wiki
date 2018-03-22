@@ -6,9 +6,6 @@ Welcome to the S3QACoreFramework wiki!
 [[Getting started]]
 
 [[Documentation]]
-        Input Data Format
-        Data and Representations
-        Learning functions
 
 [[Tutorials]]
         Where can I find more examples ?
