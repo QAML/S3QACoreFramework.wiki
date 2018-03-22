@@ -48,4 +48,4 @@ Each instance consists of one question and a number of attached thread comments.
 
 ## Task B: forum questions ranking given a fresh question
 
-## Task A: comment ranking given a fresh question (and a forum question)
+
