@@ -18,7 +18,7 @@ Each instance consists of one question and a number of attached thread comments.
 
     * id - unique identifier
     * lang - language of the text (e.g., en, ar)
-    * numberOfCandidates - ??
+    * numberOfCandidates - number of comments in this thread
 
   * optional attributes
 
@@ -34,7 +34,7 @@ Each instance consists of one question and a number of attached thread comments.
       * id - unique identifier
       * lang - language of the text (e.g., en, ar)
       * index - position of the comment in the thread
-      * totalNumberExamples - ??
+      * totalNumberExamples - total number of comments in the dataset
 
     * optional attributes
 
