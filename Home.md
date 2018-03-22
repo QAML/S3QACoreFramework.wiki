@@ -1,15 +1,10 @@
 Welcome to the S3QACoreFramework wiki!
-    Home
+
+
 [[What is S3QA?]]
       
 [[Getting started]]
-        Running KeLP
-        Input Data Format
-        Generating Input Data
-        KeLP for developers
-            Using KeLP via Maven
-            A first linear model
-            A first kernel-based model
+
 [[Documentation]]
         Input Data Format
         Data and Representations
