@@ -12,8 +12,7 @@ Welcome to the S3QACoreFramework wiki!
 
 [[Resources]]
         
-  
-    About us
+[[About us]]
 
 
 
