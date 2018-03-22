@@ -4,6 +4,7 @@ one minimal jar executable without needs to download anything else ready to be e
 
 #         Running S3QA
 
+Link to the SemEval data to download and ready to be used in our Jar→ ask salvatore if it is ready.
 
 Simple <Question, Comment> classifier
 
