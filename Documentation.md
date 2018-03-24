@@ -48,4 +48,35 @@ Each instance consists of one question and a number of attached thread comments.
 
 ## Task B: forum questions ranking given a fresh question
 
+Each instance consists of one new question and a number of attached forum questions. The elements and attributes are as follows:
+
+* user_question
+
+  * subject - subject of the question (mandatory)
+  * body -  body of the question (mandatory)
+  * required attributes
+
+    * id - unique identifier
+    * lang - language of the text (e.g., en, ar)
+    * numberOfCandidates - number of related questions (to be ranked)
+
+  * related_question
+  
+  * subject - subject of the question (mandatory)
+  * body -  body of the question (mandatory)
+  * required attributes
+
+    * id - unique identifier
+    * lang - language of the text (e.g., en, ar)
+    * index (??)
+    * totalNumberExamples - total number of question candidates (??)
+
+  * optional attributes
+
+    * relevance - whether the forum question is relevant for the user the question or not
+    * category - if the forum has different categories
+    * date - posting time 
+    * rank - ranking of the question (??)
+    * userID - unique id of the poster
+    * userName - name of the poster
 
