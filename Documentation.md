@@ -4,7 +4,7 @@ Different community question-and-answering datasets have different data formats.
 
 In S3QA we opt for a generic XML format and readers to pass from original corpora formats to ours. (e.g., [[this one|https://github.com/QAML/S3QACoreFramework/blob/master/src/main/java/qa/qcri/iyas/data/reader/XmlSemeval2016CqaEn.java]]).
 
-We contemplate three potential tasks, described [[here|ss]]. XSD templates are provided for each as follows.
+We contemplate two potential tasks, described [[here|ss]]. XSD templates are provided for each as follows.
 
 ## Task A: comment ranking given a forum question
 
