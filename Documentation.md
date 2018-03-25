@@ -68,15 +68,15 @@ Each instance consists of one new question and a number of attached forum questi
 
     * id - unique identifier
     * lang - language of the text (e.g., en, ar)
-    * index (??)
-    * totalNumberExamples - total number of question candidates (??)
+    * index - position in the list of related questions (e.g., given by a search engine)
+    * totalNumberExamples - total number of question candidates 
 
   * optional attributes
 
     * relevance - whether the forum question is relevant for the user the question or not
     * category - if the forum has different categories
     * date - posting time 
-    * rank - ranking of the question (??)
+    * rank - ranking of the question 
     * userID - unique id of the poster
     * userName - name of the poster
 
