@@ -5,7 +5,7 @@ Welcome to the S3QACoreFramework wiki!
       
 [[Getting started]]
 
-[[Installation]]
+<!-- [[Installation]] -->
 
 [[Documentation]]
 
