@@ -8,8 +8,21 @@ S3QA is rather flexible and can be extended by incorporating new linguistic comp
 
 In addition to support state-of-the-art community question answering models, S3QA also enables multilingual (e.g., Arabic) pipelines.
 
-## Feature computation
+## Representations
 
 
-# License and Citing
+### Vectorial Features
 
+Through [[dkpro|https://dkpro.github.io/dkpro-similarity/]], S3QA can compute a manifold of similarities between a pair of texts including:
+* Greedy string tiling
+* Levenshtein distance
+* Longest common subsequence
+* word _n_-gram cosine
+
+### Parse trees
+
+As S3QA takes advantage of [[kelp|http://kelp-ml.org/]] to perform learning, in can use sophisticated kernels, such as the [[tree kernel|https://en.wikipedia.org/wiki/Tree_kernel]]. S3QA produces parse trees with Stanford's [[coreNLP|https://stanfordnlp.github.io/CoreNLP/]] and feeds them into the kelp for learning, beside the aforementioned features.
+
+## Learning Algorithms
+
+By relying on [[kelp|http://kelp-ml.org/]], S3QA supports a number of kernel-based learning models (and their combination). Such kernels include the standard linear, polynomial, and RBF kernels. But the interesting stuff starts when using more sophisticated kernels, such as the partial tree kernel, which is applied on parse trees in our case.
