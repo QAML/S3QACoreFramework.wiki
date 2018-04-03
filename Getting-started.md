@@ -1,10 +1,10 @@
-# Compiling the source code locally
+# Preliminaries: compiling the source code locally
 Once the project has been cloned from github, in order to create a jar, type the following commands
 > mvn compile
 > mvn package -D skipTests
 The following file should have been created: target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar
 
-# Invoking the S3QA Pipeline deployed on our cluster for creating the representation of the data
+# Example 1: Invoking the S3QA Pipeline deployed on our cluster for creating the representation of the data
 We are currently hosting a instance of our pipeline on our server. 
 Such instance can be invoked remotely from any client.
 Assuming to be in the main folder of the project, the following command creates the feature representation of the ConvKN team submission at [SemEval 2016 task 3-B](http://alt.qcri.org/semeval2016/task3/) competition:
