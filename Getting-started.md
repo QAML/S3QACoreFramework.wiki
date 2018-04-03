@@ -11,7 +11,7 @@ Assuming to be in the main folder of the project, the following command creates 
 
 > java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -ef --input-file src/test/resources/data/XML/SemEval/English/SemEval2016-Task3-CQA-QL-dev.xml --output-file convkn-semeval16-3B-train.klp -ip cqa.iyas.qcri.org -qn fe1 -rt qr --rank --sims --t
 
-The jar executes the class Starter.java, which provides a convenient interface to invoke the functionalities of the pipeline. The option -ef indicates that feature extraction will be performed, -ip is the address of the  machine where the pipeline is deployed, -qn is the name of the remote queue where the request will be sent (there might be more than one service deployed on the same remote cluster), -rt is the task, semeval task 3-B is a question re-ranking task; --rank --sims --t are the representation that need to be computed (rank feature, similarities, parse trees, see [the paper](http://www.aclweb.org/anthology/S16-1138) for a description of the representation)
+The jar executes the class Starter.java, which provides a convenient interface to invoke the functionalities of the pipeline. The option -ef indicates that feature extraction will be performed, -ip is the address of the  machine where the pipeline is deployed, -qn is the name of the remote queue where the request will be sent (there might be more than one service deployed on the same remote cluster), -rt is the task, semeval task 3-B is a question re-ranking task; --rank --sims --t are the representation that need to be computed (rank feature, similarities, parse trees, see [the ConvKN paper](http://www.aclweb.org/anthology/S16-1138) for a description of the representation)
 
 # The Starter class
 Describe its options here?
