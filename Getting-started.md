@@ -8,17 +8,20 @@ The following file should have been created: target/s3qa-uima-pipeline-core-0.0.
 
 # Example 1: Invoking the S3QA Pipeline deployed on our cluster for creating the representation of the data
 
-Assuming to be in the main folder of the project, the following command creates the feature representation of the ConvKN team submission at [SemEval 2016 task 3-B](http://alt.qcri.org/semeval2016/task3/) competition:
+Assuming to be in the main folder of the project, the following command creates the feature representation of the [ConvKN team](http://www.aclweb.org/anthology/S16-1138) submission at [SemEval 2016 task 3-B](http://alt.qcri.org/semeval2016/task3/) competition:
 
-> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -ef --input-file src/test/resources/data/XML/SemEval/English/SemEval2016-Task3-CQA-QL-dev.xml --output-file convkn-semeval16-3B-train.klp -ip cqa.iyas.qcri.org -qn featureExtractionScaleout1 -rt qr
+> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -ef --input-file src/test/resources/data/XML/SemEval/English/SemEval2016-Task3-CQA-QL-dev.xml --output-file convkn-semeval16-3B-train.klp -ip cqa.iyas.qcri.org -qn featureExtractionScaleout20 -rt qr
 
-The jar executes the class Starter.java, which provides a convenient interface to invoke the functionalities of the pipeline. The option -ef indicates that feature extraction will be performed, -ip is the address of the  machine where the pipeline is deployed, -qn is the name of the remote queue where the request will be sent (there might be more than one service deployed on the same remote cluster), -rt is the task, semeval task 3-B is a question re-ranking task; --rank --sims --t are the representation that need to be computed (rank feature, similarities, parse trees, see [the ConvKN paper](http://www.aclweb.org/anthology/S16-1138) for a description of the representation)
+The jar executes the class Starter.java, which provides a convenient interface to invoke the functionalities of the pipeline. The option -ef indicates that feature extraction will be performed, -ip is the address of the  machine where the pipeline is deployed, -qn is the name of the remote queue where the request will be sent (there might be more than one service deployed on the same remote cluster), -rt is the task, semeval task 3-B is a question re-ranking task. 
 
 # Example 2: Invoking the S3QA Pipeline deployed on our cluster for performing learning and classification
 
+Learning on the pipeline 
 
 
 <!-- 
+scaleout=1 168.707 seconds
+scaleout=20 13.177 seconds
 # The Starter class
 Describe its options here?
 
@@ -26,17 +29,21 @@ Link to the SemEval data to download and ready to be used in our Jar→ ask salv
 Simple <Question, Comment> classifier
 
 need to use just simple features
--->
+
 
 Simple <Question, Question> classifier
 
 need to use just simple features
-
+-->
 <!--#         Generating Input Data
         KeLP for developers
             Using KeLP via Maven
             A first linear model
             A first kernel-based model
+
+deploy pipeline on server
+3.1. /export/alt02/jdk1.8.0_91/bin/java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -dl -fqn featureExtractionScaleout20 -ip 10.2.5.64 -qn convknLearning -r -s -t
+
 -->
 
 # A first example
