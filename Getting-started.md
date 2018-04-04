@@ -16,8 +16,10 @@ The jar executes the class Starter.java, which provides a convenient interface t
 
 # Example 2: Invoking the S3QA Pipeline deployed on our cluster for performing learning and classification
 
-Learning on the pipeline 
+Learning can be invoked with the following command:
+> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -l -ip cqa.iyas.qcri.org -qn convknLearning -if src/test/resources/data/XML/SemEval/English/SemEval2016-Task3-CQA-QL-dev.xml -of convknModel -rt qr
 
+convknModel is the name of the output file. Such file does not contain the model. 
 
 <!-- 
 scaleout=1 168.707 seconds
@@ -43,6 +45,13 @@ need to use just simple features
 
 deploy pipeline on server
 3.1. /export/alt02/jdk1.8.0_91/bin/java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -dl -fqn featureExtractionScaleout20 -ip 10.2.5.64 -qn convknLearning -r -s -t
+
+
+
+> cat convknModel
+> 1522855397350.mdl
+
+/export/alt02/jdk1.8.0_91/bin/java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -dc -fqn featureExtractionScaleout20 -ip 10.2.5.64 -qn convknLearning -mf 
 
 -->
 
