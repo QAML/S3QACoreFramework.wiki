@@ -18,7 +18,7 @@ The representation are saved on file "convkn-semeval16-3B-train.klp" in [KeLP](h
 # Example 2: Invoking the S3QA Pipeline deployed on our cluster for performing learning and classification
 
 Learning can be invoked with the following command:
-> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -l -ip cqa.iyas.qcri.org -qn convknLearning -if src/test/resources/data/XML/SemEval/English/SemEval2016-Task3-CQA-QL-dev.xml -of convknModel -rt qr
+> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -l -ip cqa.iyas.qcri.org -qn convknLearning -if src/test/resources/data/XML/SemEval/English/SemEval2016-Task3-CQA-QL-train.xml -of convknModel -rt qr
 
 Finally, classification can be invoked with the following command:
 > java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -c -if src/test/resources/data/XML/SemEval/English/SemEval2016-Task3-CQA-QL-test.xml -ip cqa.iyas.qcri.org -of scores -qn convknClassification -rt qr
