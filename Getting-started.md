@@ -45,7 +45,7 @@ need to use just simple features
             A first linear model
             A first kernel-based model
 
-deploy pipeline on server
+deploy pipeline on server (on altcluster02)
 3.1. /export/alt02/jdk1.8.0_91/bin/java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -dl -fqn featureExtractionScaleout20 -ip 10.2.5.64 -qn convknLearning -r -s -t
 
 > cat convknModel
