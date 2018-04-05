@@ -13,6 +13,7 @@ Assuming to be in the main folder of the project, the following command creates 
 > java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -ef --input-file src/test/resources/data/XML/SemEval/English/SemEval2016-Task3-CQA-QL-train.xml --output-file convkn-semeval16-3B-train.klp -ip cqa.iyas.qcri.org -qn featureExtractionScaleout20 -rt qr
 
 The jar executes the class Starter.java, which provides a convenient interface to invoke the functionalities of the pipeline. The option -ef indicates that feature extraction will be performed, -ip is the address of the  machine where the pipeline is deployed, -qn is the name of the remote queue where the request will be sent (there might be more than one service deployed on the same remote cluster), -rt is the task, semeval task 3-B is a question re-ranking task. 
+The representation are saved on file "convkn-semeval16-3B-train.klp" in [KeLP](http://www.kelp-ml.org/) format.
 
 # Example 2: Invoking the S3QA Pipeline deployed on our cluster for performing learning and classification
 
