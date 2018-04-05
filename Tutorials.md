@@ -1,7 +1,10 @@
-#How to deploy the pipeline on your own cluster
+# How to deploy the pipeline on your own cluster
 
-# A first example
+The pipeline communicates with client machines through a Broker. Therefore the first task is to deploy the broker:
 
+> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --start-broker
+
+<!--
 1. Run the Broker: java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --start-broker
 2. Deploy the Feature Extraction, Learning and Classification modules: /export/alt02/jdk1.8.0_91/bin/java -jar target/s3qa-uima-pipeline-co-0.0.1-SNAPSHOT.jar --deploy-feature-extraction -ip 127.0.0.1 --queue-name feature_extraction --scaleout 5 -s -t -r
 3. Perform feature extraction. From the client machine type: /export/alt02/jdk1.8.0_91/bin/java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -ef --input-file src/test/resources/data/XML/SemEval/English/SemEval2016-Task3-CQA-QL-dev.xml --output-file dataset.klp --queue-name feature_extraction -ip 127.0.0.1 -rt qr
@@ -27,5 +30,6 @@
 
 ## With different kernels
 
+-->
 <!--# Where can I find more examples ? -->
 
