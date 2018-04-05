@@ -1,10 +1,11 @@
 # How to deploy the pipeline on your own cluster
 
 Client machines communicate with the pipeline through a Broker. 
-Therefore the first task is to deploy the broker.
-After compiling and packaging the project files (see )
+Therefore, after compiling and packaging the project files (see installation instruction in the README.md file), the first task is to deploy the broker
 
 > java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --start-broker
+
+
 
 <!--
 1. Run the Broker: java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --start-broker
