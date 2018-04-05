@@ -60,6 +60,7 @@ deploy pipeline on server (on altcluster02)
 
 -->
 
+<!--
 # A first example
 
 1. Run the Broker: java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --start-broker
@@ -78,4 +79,4 @@ deploy pipeline on server (on altcluster02)
 
 4. Run the pipeline
 4.1. /export/alt02/jdk1.8.0_91/bin/java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -l --input-file src/test/resources/data/XML/SemEval/English/SemEval2016-Task3-CQA-QL-dev.xml --output-file output_model --queue-name learning -rt qr -ip 127.0.0.1
-
+-->
