@@ -1,10 +1,13 @@
 In order to give an idea of the capabilities of our pipeline, we are running an instance on our server and we show how to use the S3QACore Framework to invoke it from a client machine.
 
 # Preliminaries: compiling the source code locally
+Before testing the following examples, the project needs to be installed (see instructions in the README.md file).
+<!--
 Once the project has been cloned from github, in order to create a jar, type the following commands
 > mvn compile
 > mvn package -D skipTests
-The following file should have been created: target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar
+-->
+At the end, the following file should have been created: target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar
 
 # Example 1: Invoking the S3QA Pipeline deployed on our cluster for creating the representation of the data
 
