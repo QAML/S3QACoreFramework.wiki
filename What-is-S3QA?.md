@@ -10,6 +10,7 @@ In addition to support state-of-the-art community question answering models, S3Q
 
 ## Representations
 
+The features are the ones used in [ConvKN at SemEval-2016 Task 3: Answer and Question Selection for Question Answering on Arabic and English Fora](http://aclweb.org/anthology/S16-1138)
 
 ### Vectorial Features
 
