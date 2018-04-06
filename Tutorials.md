@@ -9,6 +9,7 @@ Therefore, after compiling and packaging the project files (see installation ins
 
 This is the machine responsible for the communication between the service and the client. To deploy it, run the following command:
 > java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --start-broker -ip [machine_ip]
+
 where [machine_ip] should be the IP address of the computer with the pipeline (do not add the brackets).
 
 With the broker up, we are now ready to communicate with the server. Note that [machine_ip] will be the value we have to use in the rest of instructions.
