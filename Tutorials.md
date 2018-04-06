@@ -41,7 +41,7 @@ where [path.to.local.file] is a file in the client containing one single line: t
 
 ***
 
-Now that the cluster is up and the required modules are running, you can execute exactly the same commands as in [getting started](../Getting-started), the difference being that now all the processing load is carried out on the server. Keep in mind that you need to use the same IP of the broker to send the jobs there.
+Now that the cluster is up and the required modules are running, you can execute exactly the same commands as in [getting started](../Getting-started), the difference being that now all the processing load is carried out on your cluster. Keep in mind that you need to use the same IP of the broker to send the jobs there.
 
 
 
