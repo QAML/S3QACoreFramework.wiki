@@ -1,9 +1,28 @@
 # How to deploy the pipeline on your own cluster
 
 Client machines communicate with the pipeline through a Broker. 
-Therefore, after compiling and packaging the project files (see installation instruction in the README.md file), the first task is to deploy the broker
+Therefore, after compiling and packaging the project files (see installation instruction in the README.md file).
 
-> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --start-broker
+First deploy the broker; that is, the machine responsible for the communication between the service and the client:
+
+> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --start-broker -ip [machine_ip]
+
+where [machine_ip] should be the IP address of the computer with the pipeline (do not add the brackets).
+
+Now deploy the feature extraction module:
+
+> java -jar target/s3qa-uima-pipeline-co-0.0.1-SNAPSHOT.jar --deploy-feature-extraction -ip [machine_ip] --queue-name feature_extraction --scaleout [machines] [-s -t -r]
+
+where [machines] is the number of computers that will perform the computation (e.g., 5). Parameters -s, -t, and -r refer to the available similarities, parse trees, and ranking feature. Details on these representations are available [here](../What-is-S3QA%3F).
+
+Next, deploy the learning module:
+
+> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --deploy-learning -ip [machine_ip] --queue-name learning --feature-extraction-queue-names feature_extraction -s
+
+In this case, the queue is "learning" and we are instructing it where to look at to extract the features form the dataset (--feature-extraction-queue-names)
+
+
+
 
 
 <!--
