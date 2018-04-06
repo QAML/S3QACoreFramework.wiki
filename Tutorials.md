@@ -32,7 +32,7 @@ In this case, the queue is "learning" and we are instructing it where to look at
 
 ## Deploying the classification module
 
-Now, if you have a previously-computed model, you can learn on a dataset. To deploy the classification module, run:
+Now, if you have a previously-computed model, you can classify new entries. To deploy the classification module, run:
 
 > java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --dc -ip [machine_ip] --queue-name classification --feature-extraction-queue-names feature_extraction --model-file [path.to.local.file]
 
