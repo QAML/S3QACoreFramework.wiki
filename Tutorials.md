@@ -20,7 +20,7 @@ Deploying this module is necessary, regardless of what computation you want to p
 
 > java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --deploy-feature-extraction -ip [machine_ip] --queue-name feature_extraction --scaleout [machines] [-s -t -r]
 
-where [machines] is the number of computers that will perform the computation (e.g., 5). Parameters -s, -t, and -r refer to the available similarities, parse trees, and ranking feature. Details on these representations are available [here](../What-is-S3QA%3F).
+where [machines] is the number of computers that will perform the computation (e.g., 5). Parameters -s, -t, and -r refer to the available similarities, parse trees, and ranking feature. Details on these representations are available [here](https://github.com/QAML/S3QACoreFramework/wiki/What-is-S3QA%3F).
 
 ## Deploying the learning module
 
@@ -41,7 +41,7 @@ where [path.to.local.file] is a file in the client containing one single line: t
 
 ***
 
-Now that the cluster is up and the required modules are running, you can execute exactly the same commands as in [getting started](../Getting-started), the difference being that now all the processing load is carried out on your cluster. Keep in mind that you need to use the same IP of the broker to send the jobs there.
+Now that the cluster is up and the required modules are running, you can execute exactly the same commands as in [getting started](https://github.com/QAML/S3QACoreFramework/wiki/Getting-started), the difference being that now all the processing load is carried out on your cluster. Keep in mind that you need to use the same IP of the broker to send the jobs there.
 
 
 
