@@ -3,7 +3,7 @@
 Here we explain how to deploy the S3QA on a cluster. The different modules (feature extraction, learning, and classification) have to be deployed in order to call them and do the corresponding computations afterwards.
 
 Client machines communicate with the pipeline through a Broker. 
-Therefore, after compiling and packaging the project files (see installation instruction in the [README.md](https://github.com/QAML/S3QACoreFramework) file), the following steps have to be followed. Note that, regardless of what you want to do, the feature extraction module must be deployed.
+After compiling and packaging the project files (see installation instruction in the [README.md](https://github.com/QAML/S3QACoreFramework) file), the following steps have to be followed. Note that, regardless of what you want to do, the feature extraction module must be deployed.
 
 ## Deploying the broker
 
@@ -18,7 +18,7 @@ With the broker up, we are now ready to communicate with the server. Note that [
 
 Deploying this module is necessary, regardless of what computation you want to perform). To do it run the following command:
 
-> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --deploy-feature-extraction -ip [machine_ip] --queue-name feature_extraction --scaleout [threads] [-s -t -r]
+> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --deploy-feature-extraction -ip [machine_ip] --queue-name feature_extraction --scaleout [threads] -s -t -r
 
 where [threads] is the number of threads (e.g., 5), each one executing one instance of the pipeline, on the machine that the command has been launched on. In order to distribute the computation, the same command above can be executed on a different machine on the cluster (keeping the same name for the queue). Parameters -s, -t, and -r refer to the available similarities, parse trees, and ranking feature. Details on these representations are available [here](https://github.com/QAML/S3QACoreFramework/wiki/What-is-S3QA%3F).
 
@@ -26,7 +26,7 @@ where [threads] is the number of threads (e.g., 5), each one executing one insta
 
 If you want to learn, deploy the corresponding module as follows:
 
-> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --deploy-learning -ip [machine_ip] --queue-name learning --feature-extraction-queue-names feature_extraction -s
+> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --deploy-learning -ip [machine_ip] --queue-name learning --feature-extraction-queue-names feature_extraction -s -t -r
 
 In this case, the queue is "learning" and we are instructing it where to look at to extract the features form the dataset (--feature-extraction-queue-names)
 
