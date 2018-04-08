@@ -18,7 +18,7 @@ With the broker up, we are now ready to communicate with the server. Note that [
 
 Deploying this module is necessary, regardless of what computation you want to perform). To do it run the following command:
 
-> java -jar target/s3qa-uima-pipeline-co-0.0.1-SNAPSHOT.jar --deploy-feature-extraction -ip [machine_ip] --queue-name feature_extraction --scaleout [machines] [-s -t -r]
+> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --deploy-feature-extraction -ip [machine_ip] --queue-name feature_extraction --scaleout [machines] [-s -t -r]
 
 where [machines] is the number of computers that will perform the computation (e.g., 5). Parameters -s, -t, and -r refer to the available similarities, parse trees, and ranking feature. Details on these representations are available [here](../What-is-S3QA%3F).
 
