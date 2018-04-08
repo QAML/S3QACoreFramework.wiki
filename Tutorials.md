@@ -34,7 +34,7 @@ In this case, the queue is "learning" and we are instructing it where to look at
 
 Now, if you have a previously-computed model, you can classify new entries. To deploy the classification module, run:
 
-> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar --dc -ip [machine_ip] --queue-name classification --feature-extraction-queue-names feature_extraction --model-file [path.to.local.file]
+> java -jar target/s3qa-uima-pipeline-core-0.0.1-SNAPSHOT.jar -dc -ip [machine_ip] --queue-name classification --feature-extraction-queue-names feature_extraction --model-file [path.to.local.file]
 
 where [path.to.local.file] is a file in the client containing one single line: the name of the previously-computed  model file in the server.
 
